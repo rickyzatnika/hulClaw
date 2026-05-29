@@ -1,0 +1,21 @@
+{
+  "name": "assisten-wa",
+  "version": "1.0.0",
+  "description": "WhatsApp AI Assistant with Groq, Tavily & MongoDB",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc11",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "groq-sdk": "^0.19.0",
+    "mongoose": "^8.14.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
